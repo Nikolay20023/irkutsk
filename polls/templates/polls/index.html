@@ -50,6 +50,24 @@
         <h1>Фотографии</h1>
       </blockquote>
     </figure>
+    <div class="container my-5">
+    <div class="slider-for align-items-center justify-content-center">
+      {% for slide in slides %}
+        <div class="d-flex align-items-center justify-content-center">
+          <a data-fancybox="gallery" href="{{ slide.image.url }}"></a>
+            <img width="400" height="400" src="{{ slide.image.url }}" class="img-fluid align-items-center justify-content-center" alt="{{ slide.title }}">
+          </a>
+        </div>
+      {% endfor %}
+    </div>
+    <div class="slider-nav mt-3">
+      {% for slide in slides %}
+        <div>
+          <img width="200" height="200" src="{{ slide.image.url }}" class="img-fluid" alt="{{ slide.title }}">
+        </div>
+      {% endfor %}
+    </div>
+  </div>
 </div>
 
 {% endblock %}
