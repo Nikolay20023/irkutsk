@@ -1,10 +1,16 @@
  <header>
     {% load static %}
-    <nav class="navbar navbar-light" style="background-color: lightskyblue">
-        <div class="container">
+    <nav class="navbar navbar-light" style="background-color: #17191D">
+        <div class="container" style="background-color: #17191D">
+          <div class="col-3">
+             <img src="{% static 'img/fav/group.png' %}" width="30" height="30" class="d-inline-block align-top" alt="">
+          </div>
+            <div class="col-3 text-white text-align-right">Преимущества</div>
+            <div class="col-3 text-white">фотографии</div>
           <a class="navbar-brand" >
-            <img src="{% static 'img/fav/group.png' %}" width="30" height="30" class="d-inline-block align-top" alt="">
-            <span style="color:red">Ya</span>tube
+            
+           
+            <button type="button" class="btn btn-danger ">Вход</button>
           </a>
           {# Добавлено в спринте #}
     

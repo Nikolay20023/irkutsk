@@ -1,8 +1,55 @@
 {% extends 'base.html' %}
 {% block title %}
-  Последние обновления на сайте
+  Космическое агентство
 {% endblock %}
-{% block header %}Последние обновления на сайте{% endblock  %}
+{% block header %}Космическое агентство{% endblock  %}
 {% block content %}
+<div class="container-fluid bg-dark text-white" >
+      {% load static %}
+  <div class="row justify-content-start ">
+    <figure class="text-center">
+      <blockquote class="blockquote">
+        <h1>Космическое агентство</h1>
+      </blockquote>
+      <figcaption class="blockquote-footer">
+       Национальное управление по аэронавтике и исследованию космического пространства — ведомство,<br > относящееся к федеральному правительству США и подчиняющееся непосредственно президенту США.
+      </figcaption>
+    </figure>
+  </div>
+  <div class="row">
+    <div class="col-6">
+      <img src="{% static 'img/Фото.png' %}" width="555" height="457" class="d-inline-block align-top" alt="">
+    </div>
+    <div class="col-6">
+      <div class="row">
+        <div class="col-3">
+              <img src="{% static 'img/bi_moon-stars-fill.png' %}" width="64" height="64" alt="...">
+                <p class="card-text">Исследовательские станции на Луне — шаг к новым открытиям!</p>
+        </div>
+        <div class="col-3">
+            <img src="{% static 'img/bxs_medal.png' %}" width="64" height="64" alt="...">
+                <p class="card-text">Золотая медаль <br>по научным исследованиям</p>
+        </div>
+      </div>
+      <div class="row">
+          <div class="col-3">
+              <img src="{% static 'img/fa6-solid_shuttle-space.png' %}" width="64" height="64" alt="...">
+                <p class="card-text">Спейс шаттлы —пилотируемые корабли</p>
+        </div>
+        <div class="col-3">
+            <img src="{% static 'img/ion_telescope.png' %}" width="64" height="64" alt="...">
+                <p class="card-text">Лучшее телескопическое оборудование</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="container-fluid bg-dark text-white" >
+  <figure class="text-center">
+      <blockquote class="blockquote">
+        <h1>Фотографии</h1>
+      </blockquote>
+    </figure>
+</div>
 
 {% endblock %}
